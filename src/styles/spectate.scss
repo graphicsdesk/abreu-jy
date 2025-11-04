@@ -523,11 +523,17 @@ header {
   }
 }
 
+@media (max-width: 689) {
+  .cover-hed header {
+    margin-top: 50%;
+    transform: translateY(-120%);
+  }  
+}
 
 @media (max-width: 500px) {
   .cover-hed header {
     margin-top: 50%;
-    transform: translateY(-160%);
+    transform: translateY(-145%);
   }  
 
   header #headline {
@@ -546,7 +552,7 @@ header {
 @media (max-width: 340px) {
   .cover-hed header {
     margin-top: 50%;
-    transform: translateY(-140%);
+    transform: translateY(-130%);
   }  
 
   header #headline {

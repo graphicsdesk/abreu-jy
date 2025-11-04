@@ -7,12 +7,352 @@
       "root": "./src/partials",
       "locals": {
         "top": [],
-        "body": [],
+        "body": [
+          {
+            "type": "text",
+            "value": "On a Saturday afternoon in October, dozens of West Harlem residents marched to the office of District 7 City Council member Shaun Abreu, CC ’14, calling for him to be voted out of his two-term seat. The march had begun just five blocks away, at the source of the conflict—a proposed supportive housing development at 1727 Amsterdam Ave. that five Community Board 9 members have opposed for years, urging greater community input."
+          },
+          {
+            "type": "text",
+            "value": "Instead of gaining a greater platform for advocacy, however, they were ousted from the board."
+          },
+          {
+            "type": "text",
+            "value": "“This gentleman who occupies this office unfortunately tried to kick me off the board because I said we have too much supportive housing in the immediate area,” Victor Edwards, chair of CB9, said at the rally, referring to Abreu."
+          },
+          {
+            "type": "text",
+            "value": "Edwards, alongside other community members, has opposed the development at 1727 Amsterdam Ave. since 2022, when CB9 first <a href=\"https://www.columbiaspectator.com/city-news/2022/10/09/planned-demolition-of-harlem-medical-center-shocks-community/\">found out</a> about the project. The board has argued that it will contribute to the “oversaturation” of supportive housing facilities in West Harlem and <a href=\"https://www.columbiaspectator.com/city-news/2025/10/14/under-resourced-and-oversaturated-community-board-9-residents-criticize-proposed-development-at-long-awaited-public-hearing/\">displace</a> one of the only federally qualified medical centers in the neighborhood. Residents and CB9 members have voiced these concerns for nearly three years, but the city has refused to facilitate the community review process, called the Uniform Land Use Review Procedure, which is required for a project like this one that involves city-owned land."
+          },
+          {
+            "type": "text",
+            "value": "That changed in June 2025, when a representative for New York City Health and Hospitals Corporation announced at a community board meeting that ULURP would apply after all. The seven-month-long review process formally began on Sept. 15."
+          },
+          {
+            "type": "text",
+            "value": "<i>[Read more: </i><a href=\"https://www.columbiaspectator.com/city-news/2025/10/14/under-resourced-and-oversaturated-community-board-9-residents-criticize-proposed-development-at-long-awaited-public-hearing/\"><i>‘Under-resourced and oversaturated’: Community Board 9 residents criticize proposed development at long-awaited public hearing’</i></a><i>]</i>"
+          },
+          {
+            "type": "text",
+            "value": "Over the summer, after CB9 alleged that the city had knowingly sidestepped ULURP for years, Manhattan Borough President Mark Levine chose not to reappoint three long-standing CB9 members. It added to a pattern: Five long-standing members were not reappointed in earlier application cycles. In interviews with Spectator, CB9 members alleged that Abreu has molded CB9 to align with his interests by working with Levine to remove critical members and appoint inexperienced residents who are financially tied to his office. Documents obtained by Spectator confirm these removals and appointments."
+          },
+          {
+            "type": "text",
+            "value": "Edwards has since been reinstated as chair, but two long-standing co-chairs of CB9’s housing and land use committee, Signe Mortensen and Liz Waytkus, remain <a href=\"https://www.thecity.nyc/2025/05/16/manhattan-community-board-development-levine-abreu/\">ousted</a> after calling for the project to go through the ULURP process earlier this year. They alleged Abreu convinced Levine not to reappoint them in retaliation for their tendency to critique development proposals."
+          },
+          {
+            "type": "text",
+            "value": "“This was calculated by Shaun and, quite frankly, Mark, to teach us a lesson about our leadership and the need to fall in line,” Waytkus told Spectator in July."
+          },
+          {
+            "type": "text",
+            "value": "In response, an Abreu spokesperson argued that the community boards have not previously been in line with their residents’ opinions."
+          },
+          {
+            "type": "text",
+            "value": "“Community board members are local volunteers selected through an open application process run by borough presidents,” Abreu’s spokesperson wrote. “Underrepresentation has been an ongoing problem on community boards across the city, with many board seats de facto dedicated to longstanding members who historically have been demographically and ideologically dissimilar from those they represent.”"
+          },
+          {
+            "type": "text",
+            "value": "Retired Assembly member Inez Dickens and current Assembly member Al Taylor spoke at the Oct. 11 rally. They said in their speeches that West Harlem has become <a href=\"https://www.columbiaspectator.com/city-news/2025/10/14/under-resourced-and-oversaturated-community-board-9-residents-criticize-proposed-development-at-long-awaited-public-hearing/\">oversaturated </a>with supportive housing facilities, which specifically serve people experiencing mental illness or recovering from drug abuse. Within a 10-block radius of the proposed development, there are already around 12 housing communities supporting individuals transitioning out of drug abuse, homelessness, or other difficult situations. Residents say that these developments have overburdened the community, especially standing in close proximity to schools and other childcare centers."
+          },
+          {
+            "type": "text",
+            "value": "“We’re not against these programs,” Dickens said. “What we are against is the oversaturation in our community. That is why we are here today, to say ‘no more.’”"
+          },
+          {
+            "type": "text",
+            "value": "“I think Shaun just sees us as being ‘no, no, no,’” Mortensen said."
+          },
+          {
+            "type": "text",
+            "value": "Recalling late committee co-chair <a href=\"https://www.columbiaspectator.com/city-news/2021/02/24/april-tyler-fierce-advocate-for-affordable-housing-in-west-harlem-has-died/\">April Tyler</a>, Mortensen contends this is not the case."
+          },
+          {
+            "type": "text",
+            "value": "“April used to have a saying: ‘We’re not the community board of no,’” Mortensen says, “We are a sounding board for the people, and we want to negotiate until we find the right thing for the neighborhood.”"
+          },
+          {
+            "type": "text",
+            "value": "Both Taylor, who currently represents District 71 in the New York State Assembly, and Dickens called for attendees to vote elected officials out of office if they fail to consider the community’s opinion on the project."
+          },
+          {
+            "type": "text",
+            "value": "“It’s the community that makes the decision, it’s the residents that make the decision,” Taylor said. “If we ain’t doing it right, then next, bring someone else in this seat.”"
+          },
+          {
+            "type": "text",
+            "value": "As the rally attendees then marched from the development site at 1727 Amsterdam Ave. to Abreu’s office, they chanted, “Shaun Abreu has got to go.”"
+          },
+          {
+            "type": "image",
+            "value": {
+              "width": "50%",
+              "asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/FKV5UXVE5NHWDIZRLZ4R2JTLNM.jpg",
+              "caption": "The rally was hosted by A Better Harlem to “address the disproportionate placement of social service facilities” in the Hamilton Heights community.",
+              "credit": "Grace Kaste"
+            }
+          },
+          {
+            "type": "text",
+            "value": "Tiffany Khan, SIPA ’10, another former CB9 member who, after opposing a mixed-use development at 701 W. 135th St., was not reappointed in 2023, was one of the speakers outside the office. She criticized Abreu’s failure to secure affordable housing for his constituents."
+          },
+          {
+            "type": "text",
+            "value": "“Please call this guy, call your borough president, and let them know we need real housing, permanently affordable housing, for the working-class poor,” Khan said."
+          },
+          {
+            "type": "text",
+            "value": "She also criticized what she and others see as Abreu’s manipulation of community board membership to serve these development interests, pointing to the removal of Edwards, herself, and others from their positions."
+          },
+          {
+            "type": "text",
+            "value": "“This guy ousted [us] from the community board because we don’t rubber stamp projects,” Khan said."
+          },
+          {
+            "type": "text",
+            "value": "<b>‘They don’t understand what being a member of the community board really means</b>’"
+          },
+          {
+            "type": "text",
+            "value": "Mortensen and Waytkus, two of the eight CB9 members ousted, were informed in May that they would not be reappointed to the community board. They believe that the removals, which Morgensen called “unprecedented,” were in retaliation to their concerns about the proposed development at 1727 Amsterdam Ave."
+          },
+          {
+            "type": "text",
+            "value": "“The reasoning is because of our discussions with Shaun Abreu about 1727, and that we had lots of questions and concerns because that came to us very suddenly, without any knowledge to us that they were going to redevelop it,” Mortensen said."
+          },
+          {
+            "type": "text",
+            "value": "Community board members are appointed by the Manhattan borough president, and half of the appointees are nominated by the City Council members whose districts overlap with the community district. In 2022, Levine changed the community board application to screen for an applicant’s support for new housing developments—a change that has prompted questions about his ties to real estate developers through the nonprofit housing advocacy group Open New York."
+          },
+          {
+            "type": "text",
+            "value": "In 2024, resignations at Community Board 5, which covers much of Midtown Manhattan, occurred after <a href=\"https://www.nytimes.com/2024/07/15/nyregion/housing-development-community-boards-mark-levine.html\">allegations</a> arose that new members had joined on behalf of Open New York. That year, Levine also refused to reappoint Craig Slutzkin, a leading member of CB5 who was running for board chair against interim chair Samir Lavingia, allegedly due to his support for a resolution challenging the school system’s policy of allowing transgender girls to play on female sports teams."
+          },
+          {
+            "type": "text",
+            "value": "While the resolution was denounced as transphobic by the LGBTQ community and elected officials, CB5 members were frustrated by Levine’s decision because it derailed their effort to challenge Lavingia, whom many opposed because of his ties to a housing lobbying group."
+          },
+          {
+            "type": "text",
+            "value": "In CB9, Khan submitted an application in 2023 but was not reappointed that year. She criticized the appointment process for giving seats to people who do not live in the neighborhood or attend meetings and for penalizing members who are well-qualified but oppose Levine’s development policies."
+          },
+          {
+            "type": "text",
+            "value": "“We have politicians that deliberately circumvent those laws and try to strip away a few shreds of democracy that we have like this whole community board,” Khan said. “[They’re] appointing people that have absolutely no interest in community period, let alone the community board—who haven’t even filled out an application.”"
+          },
+          {
+            "type": "text",
+            "value": "Barry Weinberg, CC ’12, former first vice chair of CB9, also criticized Abreu’s history of appointing associates—including Juaniros Ovalle, the daughter of Norma Campusano, one of Abreu’s staffers, according to Weinberg."
+          },
+          {
+            "type": "text",
+            "value": "“You’ll see with Shaun Abreu, they’ll appoint their family members, their staffers’ family members, people they paid on their political campaigns,” Weinberg said. “Community boards are not meant to be a puppet for elected officials.”"
+          },
+          {
+            "type": "text",
+            "value": "Ovalle and Campusano appear to live together, according to records reviewed by Spectator. The address Campusano provided on the 2023 Primary Election Contest List matches the address Ovalle listed on her 2023 Manhattan community board application, which was obtained by Spectator. Additionally, payroll records identify Campusano as an aide employed by the City Council since 2022."
+          },
+          {
+            "type": "text",
+            "value": "A 2023-24 CB9 roster obtained by Spectator lists Ovalle among the new board members nominated by Abreu and appointed by Levine in 2023. Manhattan’s 12 community boards are composed of 50 volunteer members serving staggered two-year terms. As a result, 25 members are appointed or reappointed each year. The borough president seeks applicants with “histories of community involvement,” “expertise and skill sets,” and “attendance at board meetings,” a statement on Levine’s website reads."
+          },
+          {
+            "type": "text",
+            "value": "According to Ovalle’s 2023 Manhattan community board application, she did not fill out two of the four short essay prompts, writing “N/A” in response to the following: “Which two (2) Committees, among the existing ones in the Community Board you are applying to, best match your interests and experience? Why?” and “Please list any current or past boards or groups in which you are, or have been, active.”"
+          },
+          {
+            "type": "text",
+            "value": "The application included four short answer questions asking candidates to list their relevant skills, knowledge, and experience for the role, as well as identify local issues the board should address. The form also asked how the candidate heard about the application, to which Ovalle named Abreu"
+          },
+          {
+            "type": "text",
+            "value": "“She did not even answer the questions in the application,” Weinberg said, “so why would the [borough president] approve her appointment?”"
+          },
+          {
+            "type": "text",
+            "value": "Ovalle has accumulated a history of absenteeism during her short tenure on CB9. She failed to attend 14 meetings between September 2023 and January 2024: five general board meetings, five landmarks preservation and parks committee meetings, and five senior action committee meetings, according to her attendance log obtained by Spectator."
+          },
+          {
+            "type": "text",
+            "value": "Ovalle was requested to appear before the executive board in February 2024 regarding her removal from CB9. The board’s executive guidelines allow it to remove a member after three unexcused absences or five excused absences from scheduled monthly general board or committee meetings within a yearlong period."
+          },
+          {
+            "type": "text",
+            "value": "Campusano ran for district leader against Arelis Mejia in 2023, and Mejia was ousted from the board that same year. Traditionally, district leaders are responsible for voting for party leadership, choosing poll workers, and nominating judges. On the other hand, the unpaid volunteer role offers a degree of flexibility and can be used to register voters, lobby for policy changes, or connect New Yorkers to services."
+          },
+          {
+            "type": "text",
+            "value": "Campusano, Ovalle, and Mejia did not respond to requests for comment."
+          },
+          {
+            "type": "text",
+            "value": "Monica Dula, a CB9 member who was not reappointed to the board in 2023, expressed frustration over what she saw as politically planted appointees—members who, like Ovalle, “have no interest in the community” and “don’t come and participate,” she said."
+          },
+          {
+            "type": "text",
+            "value": "“It’s like they don’t understand what being a member of the community board really means,” she said."
+          },
+          {
+            "type": "text",
+            "value": "Dula, who had opposed Levine on real estate policies, received a letter stating she had not been reappointed to the board. No explanation was ever provided for her removal, she said. Then, she discovered that other members had also not been reappointed."
+          },
+          {
+            "type": "text",
+            "value": "David Hanzal, who had previously volunteered with local housing nonprofit Protect Against Landlord Abuse and Tenant Exploitation and successfully advocated for rent protections during the pandemic, believes the committee’s opposition to the 1727 Amsterdam Ave. development led to its “downfall.”"
+          },
+          {
+            "type": "text",
+            "value": "“With the purge of the co-chairs, it became very evident that this is a whitewash of ‘We’re not trying to get any pushback because we’re taking money from real estate interests,’” Hanzal said."
+          },
+          {
+            "type": "text",
+            "value": "Dula echoed the lack of “rhyme or reason” to the pattern of non-reappointments—apart from the fact that non-reappointees were “outspoken” in their opposition to Levine’s pro-housing policies and asked “too many questions.”"
+          },
+          {
+            "type": "text",
+            "value": "“I think he just made a decision: ‘These people will not be reappointed,’ kind of like Trump,” Dula said."
+          },
+          {
+            "type": "text",
+            "value": "Levine’s office did not respond to requests for comment."
+          },
+          {
+            "type": "text",
+            "value": "Anita Cheng, a former CB9 member who serves on the board of directors at her Housing Development Fund Corporation cooperative, described the non-reappointees as members who had made an “important difference” in the community."
+          },
+          {
+            "type": "text",
+            "value": "In 2021, Cheng testified before the City Council to oppose a proposal to rezone a block of historic row houses on West 142nd Street for a 17-story apartment complex. Although Levine ultimately voted against the plan, developer Soma 142 began demolishing the buildings two years later, in 2023."
+          },
+          {
+            "type": "text",
+            "value": "Hanzal recalled overhearing an argument between Levine and Cheng at a block party. The incident reflected Levine’s penchant for “personal vindication,” Hanzal said, adding that the borough president “didn’t like the way that [Cheng] opposed him.”"
+          },
+          {
+            "type": "text",
+            "value": "Cheng did not receive any explanation for not being reappointed to CB9 from Abreu or Levine."
+          },
+          {
+            "type": "text",
+            "value": "Though Levine makes the final decisions on community board applications, Dula, Cheng, and other board members think that his opinion was likely influenced by Abreu. “They just want us to co-sign on whatever he wanted,” Dula said."
+          },
+          {
+            "type": "text",
+            "value": "<b>‘Ignored and deflected’</b>"
+          },
+          {
+            "type": "text",
+            "value": "While Abreu’s office has argued that the new CB9 appointments are an effort to diversify community boards, writing in their statement that “we applaud any effort to bring more New Yorkers into the process,” some residents are skeptical. Resident and active CB9 attendee Andres Orejuela said that whenever he approached Levine or Abreu with a concern, he found himself “ignored and deflected.” Abreu doesn’t respond to emails, he said, and has not attended CB9 meetings or hearings."
+          },
+          {
+            "type": "text",
+            "value": "The City Council member was not present at a <a href=\"https://www.columbiaspectator.com/city-news/2025/04/02/hamilton-heights-residents-were-surprised-by-a-supportive-housing-development-three-years-ago-theyre-still-fighting-for-public-review/\">March 8 meeting</a> held by the West Harlem Community Preservation Organization to inform residents of the proposed transfer, as they had not yet been granted the ULURP process yet. While Abreu was not in attendance, a representative from his office spoke to the community, fielding criticism and saying that “nothing is set in stone yet.”"
+          },
+          {
+            "type": "text",
+            "value": "Once ULURP began, CB9 hosted the <a href=\"https://www.columbiaspectator.com/city-news/2025/10/14/under-resourced-and-oversaturated-community-board-9-residents-criticize-proposed-development-at-long-awaited-public-hearing/\">first public hearing</a> related to the project on Oct. 8, which Abreu did not attend. In a statement to Spectator, however, he said he would consider community opinion."
+          },
+          {
+            "type": "text",
+            "value": "In June, Abreu won the Democratic nomination for his seat during the citywide primary election. He is now seeking to win a third term in November’s general election."
+          },
+          {
+            "type": "text",
+            "value": "“We did it, AGAIN!!!” Abreu wrote in a June 24 <a href=\"https://x.com/shaunabreu/status/1937687856400490830?s=46\">X post</a> announcing his victory. “Upper Manhattan used their City Council vote to fight for cleaner streets, lower rents, better schools, and real representation in local government. To all of my neighbors, thank you for trusting me. I will never stop fighting for you.”"
+          },
+          {
+            "type": "text",
+            "value": "As West Harlem residents head to the polls for the general election, trust in the City Council member is wearing thin, according to residents like Orejuela—especially in the absence of an explanation from Abreu for the community board oustings."
+          },
+          {
+            "type": "text",
+            "value": "“You’re cutting off community engagement. You’re cutting off deep commitments to the location and its people and their expertise,” Orejuela said."
+          },
+          {
+            "type": "text",
+            "value": "Weinberg also warned against a board dictated by “yes people” beholden to political power."
+          },
+          {
+            "type": "text",
+            "value": "“At the end of the day, they already have significant input to community board members,” Weinberg said of City Council members. “They just don’t have absolute control over those seats, and that’s what they want.”"
+          },
+          {
+            "type": "text",
+            "value": "For Waytkus, Mortensen, and Weinberg, the purpose of community boards is simple. Community boards should represent the views and the needs of the public interest."
+          },
+          {
+            "type": "text",
+            "value": "“They don’t want big developments. They don’t want their roads torn up. They certainly don’t want all of these trash bins taking up parking spots,” Waytkus said. “And so it’s our job as members of the community board to be able to synthesize what the issue is, what the city wants, what the community wants, and to try to come to some sort of compromise.”"
+          },
+          {
+            "type": "text",
+            "value": "<b>The Committee Resumes</b>"
+          },
+          {
+            "type": "text",
+            "value": "When Mortensen and Waytkus were ousted, many worried that their departure as co-chairs would result in the loss of institutional knowledge. However, since the board returned from its summer recess, the two have been meeting with the new housing committee co-chairs to preserve the function of the board."
+          },
+          {
+            "type": "text",
+            "value": "In addition, the new co-chairs now heading the housing and land use committee, David Ratner and Metin Sarci, both bring extensive knowledge of the housing and development landscape to their roles. Ratner is a tenant attorney and Sarci is a project manager at the New York City Housing Authority."
+          },
+          {
+            "type": "text",
+            "value": "Regarding the new co-chairs, Mortensen expressed optimism, saying, “We’ve got a couple of people in there that are ready to do some hard work, and that’s what we need, always.”"
+          },
+          {
+            "type": "text",
+            "value": "Sarci said that one of his goals as co-chair is to ensure “that what we do results in things that actually benefit the community.”"
+          },
+          {
+            "type": "text",
+            "value": "Among the top priorities for the new board is continuing to address the issues that proved to be highly contentious last year—including the controversial 1727 Amsterdam Ave. development."
+          },
+          {
+            "type": "text",
+            "value": "While the proposed supportive housing development will include some affordable housing units, Edwards said he is “looking for more affordable housing in that particular place.”"
+          },
+          {
+            "type": "text",
+            "value": "Despite the turmoil of the past few months, Mortensen affirmed her commitment to empowering the community’s voice."
+          },
+          {
+            "type": "text",
+            "value": "“We’re working just to make sure we don’t lose any momentum,” she said."
+          },
+          {
+            "type": "text",
+            "value": "<i>Staff Writer Camille Lurie can be contacted at </i><a href=\"mailto:camille.lurie@columbiaspectator.com\"><i>camille.lurie@columbiaspectator.com</i></a><i>. Follow Spectator on X @ColumbiaSpec.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Staff Writer Katharine Lee can be contacted at </i><a href=\"mailto:katharine.lee@columbiaspectator.com\"><i>katharine.lee@columbiaspectator.com</i></a><i>. Follow Spectator on X @ColumbiaSpec.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Senior Staff Writer Grace Kaste can be contacted at </i><a href=\"mailto:grace.kaste@columbiaspectator.com\"><i>grace.kaste@columbiaspectator.com</i></a><i>. Follow her on X @Grace_Kaste.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<i>Follow Spectator on X @ColumbiaSpec.</i>"
+          },
+          {
+            "type": "text",
+            "value": "<b><i>Want to keep up with breaking news? Subscribe to our </i></b><a href=\"https://columbiaspectator.us4.list-manage.com/subscribe?u=a3d2eeb1ae5560ca04f82f042&id=e51c51d62d\"><b><i>email newsletter </i></b></a><b><i>and like Spectator on </i></b><a href=\"https://www.facebook.com/columbiaspectator\"><b><i>Facebook</i></b></a><b><i>. </i></b>"
+          }
+        ],
+        "headline": "Community Board 9 members wanted more local input on new development projects. Instead, they were ousted and replaced.",
+        "dek": "In interviews with Spectator, several CB9 members alleged that City Councilmember Shaun Abreu, CC ’14, has molded CB9 to be more in line with his interests by removing critical members.",
+        "date": "November 3, 2025",
+        "byline": "By <a href=\"https://www.columbiaspectator.com/contributors/camille-lurie/\">Camille Lurie</a>, <a href=\"https://www.columbiaspectator.com/contributors/katharine-lee/\">Katharine Lee</a>, and <a href=\"https://www.columbiaspectator.com/contributors/grace-kaste/\">Grace Kaste</a>",
+        "cover_asset": "https://cloudfront-us-east-1.images.arcpublishing.com/spectator/RTB4OKHFL5HSHG7WA474YS7N54.jpg",
+        "cover_caption": "In summer 2025, Manhattan Borough President Mark Levine chose not to reappoint three long-standing CB9 members. It added to a pattern: Five other long-standing members had not been reappointed in earlier application cycles. Photo by Lynn Fu / Columbia Daily Spectator",
         "USE_NEWS_NAV": true,
         "USE_EYE_NAV": false,
-        "USE_COVER_HED": false,
+        "USE_COVER_HED": true,
         "IS_EMBED": false,
-        "DOC_URL": null
+        "DOC_URL": "https://docs.google.com/document/d/1E9fxl-vt7cyeTs-eCI83yzEvvlS4QOhSJOEGWlcnWAw/edit?usp=sharing"
       }
     }
   }
